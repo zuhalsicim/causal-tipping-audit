@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="410" viewBox="0 0 1140 410" role="img" aria-label="Integrator and precision audit for tipping points and causal discovery">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .title { font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #475569; }
+    .ptitle { font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .lbl { font-size: 10.5px; fill: #1e293b; }
+    .val { font-size: 10px; font-weight: 600; fill: #0f172a; }
+    .axis { stroke: #94a3b8; stroke-width: 1; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3 3; }
+  </style>
+  <rect width="1140" height="410" fill="#ffffff" rx="8"/>
+  <text x="24" y="30" class="title">Precision and Integrator Failure Modes in Tipping Points and Causal Discovery</text>
+  <text x="24" y="48" class="sub">Deterministic CPU + Blackwell sm_120 measurements: Ritchie 3-bus R-tipping, Kelvin CSD AUROC, and ULP-asymmetry causal reversal</text>
+  <rect x="24" y="68" width="344" height="316" fill="#f8fafc" stroke="#e2e8f0" rx="6"/>
+  <text x="36" y="90" class="ptitle">A. Ritchie 3-Bus R-Tipping Critical Rate</text>
+  <line x1="268.9" y1="104" x2="268.9" y2="354" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="34" y="125" class="lbl">RK4 fp64 ref</text>
+  <rect x="172" y="113" width="96.9" height="16" fill="#0d9488" rx="3"/>
+  <text x="273.9" y="125" class="val">51</text>
+  <text x="34" y="155" class="lbl">RK4 fp32 5e-4</text>
+  <rect x="172" y="143" width="96.9" height="16" fill="#0d9488" rx="3"/>
+  <text x="273.9" y="155" class="val">51</text>
+  <text x="34" y="185" class="lbl">RK4 fp16 5e-4</text>
+  <rect x="172" y="173" width="100.7" height="16" fill="#dc2626" rx="3"/>
+  <text x="277.7" y="185" class="val">53 (2 FS)</text>
+  <text x="34" y="215" class="lbl">RK4 bf16 5e-4</text>
+  <rect x="172" y="203" width="102.6" height="16" fill="#dc2626" rx="3"/>
+  <text x="279.6" y="215" class="val">54 (4 FS)</text>
+  <text x="34" y="245" class="lbl">RK4 fp64 5e-3</text>
+  <rect x="172" y="233" width="96.9" height="16" fill="#0d9488" rx="3"/>
+  <text x="273.9" y="245" class="val">51</text>
+  <text x="34" y="275" class="lbl">Euler fp64 5e-4</text>
+  <rect x="172" y="263" width="95.0" height="16" fill="#d97706" rx="3"/>
+  <text x="272.0" y="275" class="val">50 (1 FC)</text>
+  <text x="34" y="305" class="lbl">Euler fp64 2e-3</text>
+  <rect x="172" y="293" width="91.2" height="16" fill="#d97706" rx="3"/>
+  <text x="268.2" y="305" class="val">48 (3 FC)</text>
+  <text x="34" y="335" class="lbl">Euler fp64 5e-3</text>
+  <rect x="172" y="323" width="140.6" height="16" fill="#dc2626" rx="3"/>
+  <text x="317.6" y="335" class="val">74 (23 FS)</text>
+  <text x="36" y="371" class="sub">Dashed line: exact RK4 fp64 r_crit = 51 (FS = false safe)</text>
+  <rect x="392" y="68" width="344" height="316" fill="#f8fafc" stroke="#e2e8f0" rx="6"/>
+  <text x="404" y="90" class="ptitle">B. Kelvin CSD Early-Warning AUROC (288.15 K)</text>
+  <line x1="603.5" y1="108" x2="603.5" y2="346" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="402" y="132" class="lbl">fp64_kelvin</text>
+  <rect x="516" y="119" width="149.0" height="12" fill="#2563eb" rx="2"/>
+  <text x="669.0" y="129" class="val">AR1 0.85</text>
+  <rect x="516" y="134" width="149.9" height="12" fill="#0d9488" rx="2"/>
+  <text x="669.9" y="144" class="val">Var 0.86</text>
+  <text x="402" y="177" class="lbl">fp32_perturbation</text>
+  <rect x="516" y="164" width="149.0" height="12" fill="#2563eb" rx="2"/>
+  <text x="669.0" y="174" class="val">AR1 0.85</text>
+  <rect x="516" y="179" width="149.9" height="12" fill="#0d9488" rx="2"/>
+  <text x="669.9" y="189" class="val">Var 0.86</text>
+  <text x="402" y="222" class="lbl">fp32_kelvin_raw</text>
+  <rect x="516" y="209" width="108.0" height="12" fill="#2563eb" rx="2"/>
+  <text x="628.0" y="219" class="val">AR1 0.62</text>
+  <rect x="516" y="224" width="103.1" height="12" fill="#0d9488" rx="2"/>
+  <text x="623.1" y="234" class="val">Var 0.59</text>
+  <text x="402" y="267" class="lbl">fp16_kelvin_raw</text>
+  <rect x="516" y="254" width="87.5" height="12" fill="#2563eb" rx="2"/>
+  <text x="607.5" y="264" class="val">AR1 0.50</text>
+  <rect x="516" y="269" width="87.5" height="12" fill="#0d9488" rx="2"/>
+  <text x="607.5" y="279" class="val">Var 0.50</text>
+  <text x="402" y="312" class="lbl">bf16_kelvin_raw</text>
+  <rect x="516" y="299" width="87.5" height="12" fill="#2563eb" rx="2"/>
+  <text x="607.5" y="309" class="val">AR1 0.50</text>
+  <rect x="516" y="314" width="87.5" height="12" fill="#0d9488" rx="2"/>
+  <text x="607.5" y="324" class="val">Var 0.50</text>
+  <text x="404" y="371" class="sub">Dashed line: 0.50 random chance; perturbation fp32 matches fp64</text>
+  <rect x="760" y="68" width="356" height="316" fill="#f8fafc" stroke="#e2e8f0" rx="6"/>
+  <text x="772" y="90" class="ptitle">C. False Reverse Granger F(Y -&gt; X) vs ulp(X0)/sigma</text>
+  <line x1="814" y1="332" x2="1096" y2="332" class="axis"/>
+  <line x1="814" y1="110" x2="814" y2="332" class="axis"/>
+  <line x1="814" y1="325.6" x2="1096" y2="325.6" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="818" y="321.6" class="sub" fill="#dc2626">F=10 (p&lt;1e-6 false edge)</text>
+  <polyline fill="none" stroke="#b91c1c" stroke-width="2.4" points="816.0,331.1 818.0,331.1 824.1,331.0 834.1,331.4 854.3,331.6 894.6,317.5 955.0,212.2 1015.4,130.2 1096.0,164.0"/>
+  <circle cx="816.0" cy="331.1" r="3.6" fill="#991b1b"/>
+  <text x="800.0" y="323.1" class="val">1.3</text>
+  <circle cx="818.0" cy="331.1" r="3.6" fill="#991b1b"/>
+  <circle cx="824.1" cy="331.0" r="3.6" fill="#991b1b"/>
+  <circle cx="834.1" cy="331.4" r="3.6" fill="#991b1b"/>
+  <circle cx="854.3" cy="331.6" r="3.6" fill="#991b1b"/>
+  <circle cx="894.6" cy="317.5" r="3.6" fill="#991b1b"/>
+  <circle cx="955.0" cy="212.2" r="3.6" fill="#991b1b"/>
+  <circle cx="1015.4" cy="130.2" r="3.6" fill="#991b1b"/>
+  <circle cx="1096.0" cy="164.0" r="3.6" fill="#991b1b"/>
+  <text x="1080.0" y="156.0" class="val">261.2</text>
+  <text x="814" y="348" class="sub">0.0</text>
+  <text x="1074" y="348" class="sub">7.0</text>
+  <text x="772" y="371" class="sub">True coupling is strictly X -&gt; Y (c_{Y-&gt;X} = 0); anomaly dX stays clean</text>
+</svg>
