@@ -2,6 +2,8 @@
 
 Empirical audit of how numerical integrators and IEEE-754 floating-point precision alter rate-induced tipping boundaries, degrade Critical Slowing Down (CSD) early-warning detectors, and hallucinate reverse causal edges in strictly unidirectional dynamical systems.
 
+Interactive explorer: [Blackwell sm_120 Precision Atlas](https://zuhalsicimkaradavut.com/blackwell-atlas/) · Raw GPU dataset: [ZuhalSicim/blackwell-sciml-precision-bench](https://huggingface.co/datasets/ZuhalSicim/blackwell-sciml-precision-bench)
+
 ![Precision and integrator failure modes in tipping points and causal discovery](docs/causal_tipping_summary.svg)
 
 ## 1. Rate-Induced Voltage Collapse (`R-Tipping`) on the Ritchie et al. (2023) 3-Bus Power Grid
