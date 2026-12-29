@@ -1,5 +1,12 @@
 # causal-tipping-audit
 
+<p>
+  <a href="https://github.com/zuhalsicim/causal-tipping-audit/actions/workflows/ci.yml"><img src="https://github.com/zuhalsicim/causal-tipping-audit/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://codecov.io/gh/zuhalsicim/causal-tipping-audit"><img src="https://codecov.io/gh/zuhalsicim/causal-tipping-audit/graph/badge.svg" alt="Codecov"></a>
+  <a href="https://codespaces.new/zuhalsicim/causal-tipping-audit"><img src="https://img.shields.io/badge/Open_in-GitHub_Codespaces-black?logo=github" alt="Open in GitHub Codespaces"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache-2.0"></a>
+</p>
+
 Empirical audit of how numerical integrators and IEEE-754 floating-point precision alter rate-induced tipping boundaries, degrade Critical Slowing Down (CSD) early-warning detectors, and hallucinate reverse causal edges in strictly unidirectional dynamical systems.
 
 Interactive explorer: [Blackwell sm_120 Precision Atlas](https://zuhalsicimkaradavut.com/blackwell-atlas/) · Raw GPU dataset: [ZuhalSicim/blackwell-sciml-precision-bench](https://huggingface.co/datasets/ZuhalSicim/blackwell-sciml-precision-bench)
